@@ -1,0 +1,8 @@
+# don't upload local db or compiled stuff
+bookings.db
+__pycache__/
+*.pyc
+
+# don't upload local secrets
+.streamlit/secrets.toml
+.env
